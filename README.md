@@ -4,6 +4,9 @@ An **unofficial** Node.js client for the TikTok Creative Center API. Fetch trend
 
 > **Disclaimer:** This is not affiliated with, maintained, authorized, or endorsed by TikTok or ByteDance. Use at your own risk.
 
+<img width="753" height="530" alt="Screenshot 2026-01-19 at 9 07 55 AM" src="https://github.com/user-attachments/assets/b2ce21b7-33aa-4f76-8f0c-f1019fe91a5f" />
+
+
 ## Features
 
 - Search trending keywords by topic
